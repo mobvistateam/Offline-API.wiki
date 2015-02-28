@@ -43,43 +43,47 @@ When user click the trackurl, you should replace {androidId} & {imei} & {gaid}wi
 ***
 
 **JSON Response Example**    
-`{"status":1000,"describe":"success","campaigns":{"campaign_133":{"campaign_id":"133","trace_app_id":"com.tap4fun.spartanwar","preview_url":"https:\/\/play.google.com\/store\/apps\/details?id=com.tap4fun.spartanwar","trackurl":"http:\/\/net.mobvista.com\/click?p=eyJja......lmIn0%3D","payout":".6","begintime":"1396022400","endtime":"1427644799","icon_url":"http:\/\/d11kdtiohse1a9.cloudfront.net\/common\/201403\/201403291044087458_128X128.png","title":"FarmVille-US","appdesc":"More addictive than Clash of Clans, Join now!","appsize":"48","startrate":"4.3","category":"Game","appinstall":"1000-2000","allow_country":"GB","allow_device":"android","cap":"1000000","ads_details":{"image_0":"http:\/\/d11kdtiohse1a9.cloudfront.net\/common\/201403\/201403291044459009_320X50.jpg"}}}}`
+```java
+{"status":1000,"describe":"success","campaigns":{"campaign_133":{"campaign_id":"133","trace_app_id":"com.tap4fun.spartanwar","preview_url":"https:\/\/play.google.com\/store\/apps\/details?id=com.tap4fun.spartanwar","trackurl":"http:\/\/net.mobvista.com\/click?p=eyJja......lmIn0%3D","payout":".6","begintime":"1396022400","endtime":"1427644799","icon_url":"http:\/\/d11kdtiohse1a9.cloudfront.net\/common\/201403\/201403291044087458_128X128.png","title":"FarmVille-US","appdesc":"More addictive than Clash of Clans, Join now!","appsize":"48","startrate":"4.3","category":"Game","appinstall":"1000-2000","allow_country":"GB","allow_device":"android","cap":"1000000","ads_details":{"image_0":"http:\/\/d11kdtiohse1a9.cloudfront.net\/common\/201403\/201403291044459009_320X50.jpg"}}}}
+```
 
 **XML Response Example**    
-`<response>`    
-`<status>1000</status>`    
-`<describe>success</describe>`    
-`<campaigns>`    
-`<campaign_150>`    
-`<campaign_id>150</campaign_id>`    
-`<trace_app_id>com.boyaa.androidmarkettaiyu</trace_app_id>`    
-`<preview_url>`    
-`https://play.google.com/store/apps/details?id=com.boyaa.androidmarkettaiyu`    
-`</preview_url>`    
-`<trackurl>`    
-`http://net.mobvista.com/click.php?p=eyJ0b2...cifQ%3D%3D`    
-`</trackurl>`    
-`<payout>.8</payout>`    
-`<begintime>1390233600</begintime>`    
-`<endtime>1422719999</endtime>`    
-`<icon_url>`    
-`http://d11kdtiohse1a9.cloudfront.net/common/201401/201401211548317728_128X128.jpg`    
-`</icon_url>`    
-`<title>Texas Poker Th</title>`    
-`<appdesc>app describtion</appdesc>`    
-`<appsize>12</appsize>`    
-`<startrate>4.1</startrate>`    
-`<category>Game</category>`    
-`<appinstall>1</appinstall>`    
-`<allow_country>TH</allow_country>`    
-`<allow_device>android</allow_device>`    
-`<cap>1000000</cap>`    
-`<ads_details>`    
-`<image_49>http://d11kdtiohse1a9.cloudfront.net/04021156272247_320X50.jpg</image_49>`    
-`<image_50>http://d11kdtiohse1a9.cloudfront.net/04021156561312_320X480.jpg</image_50>`    
-`<image_51>http://d11kdtiohse1a9.cloudfront.net/04021158468154_480X320.png</image_51>`    
-`<image_52>http://d11kdtiohse1a9.cloudfront.net/04021200067834_400X300.png</image_52>`    
-`</ads_details>`     
-`</campaign_150>`    
-`</campaigns>`    
-`</response>`    
+```java
+<response>    
+<status>1000</status>    
+<describe>success</describe>    
+<campaigns>    
+<campaign_150>    
+<campaign_id>150</campaign_id>   
+<trace_app_id>com.boyaa.androidmarkettaiyu</trace_app_id>    
+<preview_url>    
+https://play.google.com/store/apps/details?id=com.boyaa.androidmarkettaiyu    
+</preview_url>    
+<trackurl>    
+http://net.mobvista.com/click.php?p=eyJ0b2...cifQ%3D%3D    
+</trackurl>    
+<payout>.8</payout>    
+<begintime>1390233600</begintime>    
+<endtime>1422719999</endtime>    
+<icon_url>    
+http://d11kdtiohse1a9.cloudfront.net/common/201401/201401211548317728_128X128.jpg    
+</icon_url>    
+<title>Texas Poker Th</title>    
+<appdesc>app describtion</appdesc>    
+<appsize>12</appsize>    
+<startrate>4.1</startrate>    
+<category>Game</category>    
+<appinstall>1</appinstall>    
+<allow_country>TH</allow_country>    
+<allow_device>android</allow_device>    
+<cap>1000000</cap>    
+<ads_details>    
+<image_49>http://d11kdtiohse1a9.cloudfront.net/04021156272247_320X50.jpg</image_49>    
+<image_50>http://d11kdtiohse1a9.cloudfront.net/04021156561312_320X480.jpg</image_50>    
+<image_51>http://d11kdtiohse1a9.cloudfront.net/04021158468154_480X320.png</image_51>    
+<image_52>http://d11kdtiohse1a9.cloudfront.net/04021200067834_400X300.png</image_52>    
+</ads_details>     
+</campaign_150>    
+</campaigns>    
+</response>    
+```
