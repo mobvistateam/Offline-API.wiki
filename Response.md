@@ -35,10 +35,12 @@ Returned content includes following parameters:
 </table>
 
 **Important:** Add device Information in the trackurl:    
-http://net.mobvista.com/click?p=eyJjaGFuxxxM5MSJ9&did={androidId}&im={imei}&gaid={gaid}    
-When user click the trackurl, you should replace {androidId} & {imei} & {gaid}with the real value of the user device, and jump to the url.    
+  
+When user click the trackurl, you can add {androidId} & {imei} & {gaid}with the real value of the user device, and jump to the url.    
+Example: http://net.mobvista.com/click?p=eyJjaGFuxxxM5MSJ9&{24c939215bb67c43}&{354786062859323}&{38400000-8cf0-11bd-b23e-10b96e40000d}
+
 > Note:     
-1. gaid refers to google advertising id.    
+1. gaid refers to google advertising id.[What is Google Advertising Id](https://support.google.com/googleplay/android-developer/answer/6048248?hl=en)    
 2. The conversion figure can not be matched if the androidId or imei is wrong.
 
 
