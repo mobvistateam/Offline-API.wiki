@@ -31,6 +31,7 @@ Returned content includes following parameters:
 <tr><td>category</td><td>App category</td><td>Application</td>
 <tr><td>appinstall</td><td>Number of app installation in Google Play</td><td>500,000,000 – 1,000,000,000</td>
 <tr><td>link_type</td><td>the link type of app</td><td>googleplay/apk/other</td>
+<tr><td>pre_click</td><td>If pre_click=false, pre-click is not allowed. If pre_click=true, pre-click is allowed. </td><td>false</td>
 </tbody>
 </table>
 
