@@ -37,8 +37,8 @@ Returned content includes following parameters:
 
 **Important:** Add device Information in the trackurl:    
   
-When user click the trackurl, you can add {androidId} & {imei} & {google advertising id} with the real value of the user device, and jump to the url.    
-Example: http://net.mobvista.com/click?p=eyJjaGFuxxxM5MSJ9&did=24c939215bb67c43&im=354786062859323&gaid=38400000-8cf0-11bd-b23e-10b96e40000d    
+When user click the trackurl, you need add {android device id} & {imei} & {google advertising id} with the real value of the user device, sub_id(sub channel id), and jump to the url.    
+Example: http://net.mobvista.com/click?p=eyJjaGFuxxxM5MSJ9&did=24c939215bb67c43&im=354786062859323&gaid=38400000-8cf0-11bd-b23e-10b96e40000d&sub_id=1057 
 
 > Note:     
 1. What is [Google Advertising ID](https://support.google.com/googleplay/android-developer/answer/6048248?hl=en)?    
