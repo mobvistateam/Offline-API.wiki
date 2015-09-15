@@ -12,7 +12,7 @@ Returned content includes following parameters:
 <tr><td>describe</td><td>The description of the status</td><td>success</td>
 <tr><td>img</td><td>Image url for src attribute</td><td>http://d11kdtiohse1a9.cloudfront.net/common/201404/201404011111296192_320X50.gif</td>
 <tr><td>impression_url</td><td>notify this URL when impression  happens</td><td>http://net.rayjump.com/agent_impression.php?campagin_id=1&....</td>
-<tr><td>trackurl</td><td>Ad click link, notice that this url is within an hour of effective</td><td>http://net.mobvista.com/click?p=eyJjaGFuxxxM5MSJ9</td>
+<tr><td>trackurl</td><td>Ad click link, notice that this url is within an hour of effective</td><td>http://net.rayjump.com/agentapi/click?cid=112&aid=33921</td>
 <tr><td>campaign_id</td><td>Campaign ID</td><td>127</td>
 <tr><td>trace_app_id</td><td>App ID</td><td>trace_app_id=com.tap4fun.spartanwar</td>
 <tr><td>preview_url</td><td>Preview link</td><td>preview_url=https://play.google.com/store/apps/details?id=com.zplay.android.mm</td>
@@ -38,7 +38,7 @@ Returned content includes following parameters:
 **Important:** Add device Information in the trackurl:    
   
 When user click the trackurl, you need add {android device id} & {imei} & {google advertising id} with the real value of the user device, sub_id(sub channel id), and jump to the url.    
-Example: http://net.mobvista.com/click?p=eyJjaGFuxxxM5MSJ9&did=24c939215bb67c43&im=354786062859323&gaid=38400000-8cf0-11bd-b23e-10b96e40000d&sub_id=1057 
+Example: http://net.rayjump.com/agentapi/click?cid=112&aid=33921&did=24c939215bb67c43&im=354786062859323&gaid=38400000-8cf0-11bd-b23e-10b96e40000d&sub_id=1057 
 
 > Note:     
 1. What is [Google Advertising ID](https://support.google.com/googleplay/android-developer/answer/6048248?hl=en)?    
@@ -65,7 +65,7 @@ Example: http://net.mobvista.com/click?p=eyJjaGFuxxxM5MSJ9&did=24c939215bb67c43&
 https://play.google.com/store/apps/details?id=com.boyaa.androidmarkettaiyu    
 </preview_url>    
 <trackurl>    
-http://net.mobvista.com/click.php?p=eyJ0b2...cifQ%3D%3D    
+http://net.rayjump.com/agentapi/click?cid=112&aid=33921    
 </trackurl>    
 <payout>.8</payout>    
 <begintime>1390233600</begintime>    
