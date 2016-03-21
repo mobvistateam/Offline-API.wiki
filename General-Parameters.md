@@ -14,4 +14,4 @@
 > **IMPORTANT:** API parameters are case sensitive, and in lower case. The use of upper case characters in any of the parameters name will cause our ad-server to ignore that parameter completely.
 
 Sample of a request using these parameters:     
-http://net.rayjump.com/agentapi/ad?appid=1&apikey=8a44b3df992e13e1ef0f70d72a35c6d2&restype=json
+http://agentapi.rayjump.com/agentapi/ad?appid=1&apikey=8a44b3df992e13e1ef0f70d72a35c6d2&restype=json
