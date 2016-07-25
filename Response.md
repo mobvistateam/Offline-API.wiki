@@ -37,7 +37,7 @@ Returned content includes following parameters:
 **Important:** Add device Information in the trackurl:    
   
 When user click the trackurl, you need add {android device id} & {imei} & {google advertising id} with the real value of the user device, sub_id(sub channel id), and jump to the url.    
-Example: http://agentapi.rayjump.com/agentapi/click?cid=112&aid=33921&did=24c939215bb67c43&im=354786062859323&gaid=38400000-8cf0-11bd-b23e-10b96e40000d&sub_id=1057 
+Example: http://agentapi.rayjump.com/agentapi/click?cid=112&aid=33921&did=24c939215bb67c43&im=354786062859323&gaid=38400000-8cf0-11bd-b23e-10b96e40000d&sub_id=1057&idfa=77B8659E-BF7C-44DC-9559-D425AAD23391 
 
 > Note:     
 1. What is [Google Advertising ID](https://support.google.com/googleplay/android-developer/answer/6048248?hl=en)?    
