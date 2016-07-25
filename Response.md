@@ -41,7 +41,7 @@ Example: http://agentapi.rayjump.com/agentapi/click?cid=112&aid=33921&did=24c939
 
 > Note:     
 1. What is [Google Advertising ID](https://support.google.com/googleplay/android-developer/answer/6048248?hl=en)?    
-2. The conversion figure can not be matched if the androidId or imei is wrong.
+2. The conversion figure can not be matched if the androidId ,imei or idfa is wrong.
 
 
 ***
